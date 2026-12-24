@@ -44,15 +44,6 @@ export default defineConfigWithVueTs(
     },
   },
 
-  // Extra override for plain JavaScript files
-  {
-    files: ["**/*.js"],
-    rules: {
-      // Plain JavaScript can't declare return types
-      "@typescript-eslint/explicit-function-return-type": "off",
-    },
-  },
-
   // Keep Prettier last; this also sets "prettier/prettier" to "error"
   prettierRecommended
 );
