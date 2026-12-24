@@ -1,4 +1,3 @@
-// eslint-disable-next-line @typescript-eslint/explicit-function-return-type
 export default () => {
   const supportsObservers = (): boolean =>
     "IntersectionObserver" in window &&

@@ -2,7 +2,6 @@ import { Ref } from "vue";
 import useObservers from "~/mixins/useObservers";
 import useStaggeredIncrements from "~/mixins/useStaggeredIncrements";
 
-// eslint-disable-next-line @typescript-eslint/explicit-function-return-type
 export default () => {
   const { observeOnce } = useObservers();
   const { startIncrementing } = useStaggeredIncrements();
